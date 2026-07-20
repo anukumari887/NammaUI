@@ -11,6 +11,7 @@ let mouse = document.querySelector(".mouse")
 let wrapper = document.querySelector(".wrapper")
 let point = document.querySelector(".point")
 let hero = document.querySelector(".hero")
+let never = document.querySelector(".never")
 
 let image  = document.querySelector(".image");
 const img = document.querySelectorAll(".pic");
@@ -134,14 +135,14 @@ mode.addEventListener("click",()=>{
          mouse.style.visibility = "visible"
 })
 
-        think.addEventListener("mouseleave",(dets)=>{
+ think.addEventListener("mouseleave",(dets)=>{
             mouse.style.zIndex = "0";
-        // mouse.style.visibility = "hidden"
+        mouse.style.visibility = "hidden"
 })
 
    design.addEventListener("mouseleave",(dets)=>{
       mouse.style.zIndex = "0";
-        //  mouse.style.visibility = "hidden"
+         mouse.style.visibility = "hidden"
 })
 
 
@@ -151,6 +152,7 @@ think.addEventListener("mousemove", (a)=>{
    point.style.left = a.x + "px"
    point.style.top = a.y + "px"
    point.style.opacity = "0"
+   point.style.width = "20px"
 })
 design.addEventListener("mousemove", (a)=>{
      point.style.zIndex = "0"
@@ -158,6 +160,7 @@ design.addEventListener("mousemove", (a)=>{
    point.style.left = a.x + "px"
    point.style.top = a.y + "px"
    point.style.opacity = "0"
+   point.style.width = "20px"
 })
 
 hero.addEventListener("mousemove", (a)=>{
@@ -165,6 +168,7 @@ hero.addEventListener("mousemove", (a)=>{
    point.style.left = a.x + "px"
    point.style.top = a.y + "px"
     point.style.opacity = "1"
+    point.style.width = "20px"
 })
 
 nav.addEventListener("mousemove", (a)=>{
@@ -173,6 +177,41 @@ nav.addEventListener("mousemove", (a)=>{
    point.style.left = a.x + "px"
    point.style.top = a.y + "px"
     point.style.opacity = "1"
+    point.style.width = "20px"
+})
+hero.addEventListener("mousemove", (a)=>{
+    point.style.zIndex = "0"
+//     point.style.backgroundColor ="blue"
+//    point.style.left = a.x + "px"
+//    point.style.top = a.y + "px"
+    point.style.opacity = "0"
+})
+
+never.addEventListener("mousemove", (a)=>{
+    point.style.zIndex = "995"
+    point.style.backgroundColor ="blue"
+   point.style.left = a.x + "px"
+   point.style.top = a.y + "px"
+    point.style.opacity = "1"
+    point.style.width = "20px"
+})
+let play = document.querySelector(".play .select")
+let playground = document.querySelector(".play h1")
+play.addEventListener("mousemove", (a)=>{
+    point.style.zIndex = "995"
+    point.style.backgroundColor ="blue"
+   point.style.left = a.x + "px"
+   point.style.top = a.y + "px"
+    point.style.opacity = "1"
+     point.style.width = "20px"
+})
+playground.addEventListener("mousemove", (a)=>{
+    point.style.zIndex = "995"
+    point.style.backgroundColor ="blue"
+   point.style.left = a.x + "px"
+   point.style.top = a.y + "px"
+    point.style.opacity = "1"
+    point.style.width = "80px"
 })
 
 let w1 = document.querySelector(".w1");
